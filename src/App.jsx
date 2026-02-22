@@ -1,13 +1,10 @@
 import './index.css'
+import Navbar from './components/Navbar.jsx'
 
 function App() {
 
   return (
-    <>
-      <div>
-        Hello from React
-      </div>
-    </>
+    <Navbar  />
   )
 }
 
