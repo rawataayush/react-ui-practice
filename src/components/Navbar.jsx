@@ -14,7 +14,7 @@ const Navbar = () => {
                     <li><a href="http://" target="_blank" rel="noopener noreferrer">Events</a></li>
                     <li><a href="http://" target="_blank" rel="noopener noreferrer">Contacts</a></li>
                 </ul>
-                <button className="bg-[#0D1A2D] text-white font-light rounded-4xl">Book now <i class="ri-arrow-right-up-long-line"></i></button>
+                <button className="bg-[#0D1A2D] text-white font-light rounded-4xl cursor-pointer">Book now <i class="ri-arrow-right-up-long-line"></i></button>
             </div>
         </nav>
 )};
