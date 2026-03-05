@@ -98,7 +98,7 @@ const About = () => {
                     
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-7 text-center py-16">
                         <div>
-                            <h3 className="text-4xl font-semibold">12 000+</h3>
+                            <h3 className="text-4xl font-semibold">12000+</h3>
                             <p className="text-gray-700">Hours of play annually</p>
                         </div>
                         <div>
